@@ -88,7 +88,7 @@ figure a:hover img { opacity: .9; }
 .analysis-grid figcaption { text-align: left; font-size: 13px; }
 .analysis-grid figcaption strong { color: var(--text); }
 .citation-section { padding-block: 48px; }
-.citation-placeholder { background: #f4f5f7; border-radius: 4px; padding: 20px 24px; font-size: 14px; text-align: center; color: var(--muted); }
+.citation-section pre { background: #f4f5f7; border-radius: 4px; padding: 20px 24px; font-size: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
 footer { padding: 30px 24px 36px; background: #fafafa; text-align: center; font-size: 12px; color: var(--muted); line-height: 1.7; }
 footer p { margin-bottom: 6px; }
 .skip-link { position: absolute; left: 12px; top: -100px; padding: 8px 14px; background: #fff; z-index: 10; }
@@ -118,8 +118,6 @@ footer p { margin-bottom: 6px; }
   .author-row { display: inline; }
   .affiliations { gap: 3px 15px; }
   .resource-button { padding: 8px 12px; gap: 6px; }
-  .resource-note { display: none; }
-  .publication-links::after { content: 'Paper, arXiv, and code coming soon'; display: block; width: 100%; color: var(--muted); font-size: 12px; margin-top: 2px; }
   .section-links { gap: 22px; }
   .analysis-grid { grid-template-columns: 1fr; max-width: 340px; }
   .equation math { font-size: 16px; }
