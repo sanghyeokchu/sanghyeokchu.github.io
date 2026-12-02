@@ -1,7 +1,7 @@
 - title: "Interference-Aware DeltaNet for Streaming Data"
   authors: "<strong>Sanghyeok Chu</strong>, Pyunghwan Ahn, Gwangmo Song, Seung Hwan Kim, Honglak Lee, and Bohyung Han"
-  venue: "Under Review, 2026"
-  venue_class: under-review
+  venue: "arXiv preprint, 2026"
+  venue_class: preprint
   year: 2026
   url: https://arxiv.org/abs/2611.34985
   project_url: https://sanghyeokchu.github.io/ia-deltanet/
