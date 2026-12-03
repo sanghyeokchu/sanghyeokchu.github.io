@@ -287,14 +287,16 @@ section {
     line-height: 1.6;
 }
 
-.pub-authors a {
+.pub-authors a,
+.award-name a {
     color: inherit;
     text-decoration: underline;
     text-decoration-color: var(--color-border);
     text-underline-offset: 2px;
 }
 
-.pub-authors a:hover {
+.pub-authors a:hover,
+.award-name a:is(:hover, :focus-visible) {
     color: var(--color-accent);
 }
 
