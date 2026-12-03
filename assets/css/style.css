@@ -30,6 +30,19 @@ body {
     font-size: 15px;
 }
 
+.bio a,
+.entry-detail a {
+    color: #245c99;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.16em;
+}
+
+.bio a:is(:hover, :focus-visible),
+.entry-detail a:is(:hover, :focus-visible) {
+    text-decoration-thickness: 2px;
+}
+
 /* Navigation */
 nav {
     position: fixed;
@@ -125,15 +138,6 @@ nav.scrolled {
     font-size: 0.95rem;
     line-height: 1.8;
     margin-bottom: 1.2rem;
-}
-
-.hero-text .bio a {
-    color: var(--color-accent);
-    text-decoration: none;
-}
-
-.hero-text .bio a:hover {
-    text-decoration: underline;
 }
 
 .hero-links {
@@ -373,11 +377,6 @@ section {
     color: var(--color-text-secondary);
     margin-top: 0.3rem;
     line-height: 1.6;
-}
-
-.entry-detail a {
-    color: var(--color-accent);
-    text-decoration: none;
 }
 
 .entry-detail li {
