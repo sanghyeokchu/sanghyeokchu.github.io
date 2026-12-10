@@ -1,3 +1,14 @@
+- title: "Probabilistic Transformers for Generative Models"
+  authors: "Hyunsoo Lee, Jihwan Kim, <strong>Sanghyeok Chu</strong>, Jin Young Choi, Sungsu Hur, and Bohyung Han"
+  venue: "arXiv 2026"
+  venue_class: preprint
+  year: 2026
+  url: https://arxiv.org/abs/2612.05810
+  project_url: https://hleephilip.github.io/ProbFormer/
+  code_url: https://github.com/Hleephilip/ProbFormer_public
+  pdf_url: https://arxiv.org/abs/2612.05810
+
+
 - title: "Interference-Aware DeltaNet for Streaming Data"
   authors: "<strong>Sanghyeok Chu</strong>, Pyunghwan Ahn, Gwangmo Song, Seung Hwan Kim, Honglak Lee, and Bohyung Han"
   venue: "arXiv 2026"
