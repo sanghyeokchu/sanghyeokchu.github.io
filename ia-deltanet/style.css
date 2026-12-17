@@ -28,8 +28,7 @@ figcaption { color: var(--muted); font-size: 14px; line-height: 1.6; margin-top:
 .container { width: min(1040px, calc(100% - 48px)); margin-inline: auto; }
 .prose { max-width: 840px; margin-inline: auto; }
 .publication-header { padding-top: 56px; padding-bottom: 28px; text-align: center; }
-.publication-status { margin: 0 0 25px; font-size: 25px; font-weight: 600; }
-.publication-status span { font-size: .77em; color: var(--muted); font-weight: 400; }
+.publication-status { margin: -7px 0 10px; font-size: 2rem; line-height: 1.5; font-weight: 700; }
 .publication-authors { font-size: 20px; line-height: 1.7; }
 .publication-authors span { display: inline-block; white-space: nowrap; }
 .publication-authors sup { margin-left: 2px; }
@@ -103,7 +102,7 @@ footer p { margin-bottom: 6px; }
   h1 { font-size: 35px; letter-spacing: -.8px; }
   .desktop-break { display: none; }
   h2 { font-size: 28px; }
-  .publication-status { font-size: 22px; margin-bottom: 20px; }
+  .publication-status { font-size: 1.5rem; }
   .publication-authors { font-size: 17px; }
   .affiliations { font-size: 15px; }
   .section { padding-block: 40px; }
