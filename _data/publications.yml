@@ -1,3 +1,13 @@
+- title: "Interference-Aware DeltaNet for Streaming Data"
+  authors: "<strong>Sanghyeok Chu</strong>, Pyunghwan Ahn, Gwangmo Song, Seung Hwan Kim, Honglak Lee, and Bohyung Han"
+  venue: ICLR 2027
+  venue_class: top-tier
+  year: 2027
+  url: https://openreview.net/forum?id=q4RabT4YYh
+  project_url: https://sanghyeokchu.github.io/ia-deltanet/
+  pdf_url: https://openreview.net/forum?id=q4RabT4YYh
+
+
 - title: "Probabilistic Transformers for Generative Models"
   authors: "Hyunsoo Lee, Jihwan Kim, <strong>Sanghyeok Chu</strong>, Jin Young Choi, Sungsu Hur, and Bohyung Han"
   venue: "arXiv 2026"
@@ -7,16 +17,6 @@
   project_url: https://hleephilip.github.io/ProbFormer/
   code_url: https://github.com/Hleephilip/ProbFormer_public
   pdf_url: https://arxiv.org/abs/2612.05810
-
-
-- title: "Interference-Aware DeltaNet for Streaming Data"
-  authors: "<strong>Sanghyeok Chu</strong>, Pyunghwan Ahn, Gwangmo Song, Seung Hwan Kim, Honglak Lee, and Bohyung Han"
-  venue: "arXiv 2026"
-  venue_class: preprint
-  year: 2026
-  url: https://arxiv.org/abs/2611.34985
-  project_url: https://sanghyeokchu.github.io/ia-deltanet/
-  pdf_url: https://arxiv.org/abs/2611.34985
 
 
 - title: "Pri4R: Learning World Dynamics for Vision-Language-Action Models with Privileged 4D Representation"
