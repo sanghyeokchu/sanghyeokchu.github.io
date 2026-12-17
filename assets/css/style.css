@@ -204,6 +204,7 @@ section {
 
 .news-date {
     flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
     color: var(--color-accent);
     font-weight: 600;
     font-size: 0.82rem;
