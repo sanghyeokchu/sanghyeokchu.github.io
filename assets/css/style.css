@@ -293,7 +293,9 @@ section {
     text-decoration: none;
 }
 
-.pub-authors a:is(:hover, :focus-visible) {
+.pub-authors a:is(:hover, :focus-visible),
+.pub-authors .author-without-profile:hover {
+    cursor: pointer;
     color: #245c99;
     text-decoration: underline;
     text-underline-offset: 2px;

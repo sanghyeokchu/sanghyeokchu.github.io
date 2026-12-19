@@ -18,7 +18,7 @@
                     {%- elsif profile -%}
                         <a href="{{ profile | escape }}" target="_blank" rel="noopener">{{ name | escape }}</a>
                     {%- else -%}
-                        {{ name | escape }}
+                        <span class="author-without-profile">{{ name | escape }}</span>
                     {%- endif -%}
                     {%- if author contains '*' -%}*{%- endif -%}
                 {%- endfor -%}
