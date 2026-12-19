@@ -6,7 +6,23 @@
         <li class="pub-item">
             <span class="pub-venue {% if pub.venue_class %}{{ pub.venue_class }}{% endif %}">{{ pub.venue }}</span>
             <div class="pub-title"><span>{{ pub.title }}</span></div>
-            <div class="pub-authors">{{ pub.authors }}</div>
+            <div class="pub-authors">
+                {%- assign authors = pub.authors | split: ', ' -%}
+                {%- for author in authors -%}
+                    {%- unless forloop.first -%}, {% endunless -%}
+                    {%- assign name = author | remove_first: 'and ' | remove: '*' -%}
+                    {%- assign profile = site.data.coauthors[name] -%}
+                    {%- if author contains 'and ' -%}and {% endif -%}
+                    {%- if name == site.title -%}
+                        <strong>{{ name | escape }}</strong>
+                    {%- elsif profile -%}
+                        <a href="{{ profile | escape }}" target="_blank" rel="noopener">{{ name | escape }}</a>
+                    {%- else -%}
+                        {{ name | escape }}
+                    {%- endif -%}
+                    {%- if author contains '*' -%}*{%- endif -%}
+                {%- endfor -%}
+            </div>
             {% if pub.project_url or pub.code_url or pub.pdf_url %}
             <div class="pub-links">
                 {% if pub.pdf_url %}{% if pub.pdf_url == "#" %}<span class="pub-link-placeholder"><i class="fas fa-file-alt"></i> Paper</span>{% else %}<a href="{{ pub.pdf_url }}" target="_blank"><i class="fas fa-file-alt"></i> Paper</a>{% endif %}{% endif %}
